@@ -1,0 +1,7 @@
+### Welcome to the jankin-videokee-app wiki!
+
+# Task execution:
+
+When working on a task, create a branch from Dev, and name it similar to your task id. example "Task-001"
+When development is done, create a PR (Pull Request), set the target branch and the reviewer.
+
