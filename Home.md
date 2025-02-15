@@ -13,6 +13,8 @@ When working on a task, create a branch from Dev, and name it similar to your ta
 When development is done, create a PR (Pull Request), set the target branch and the reviewer.
 
 ## Code Structure:
-* ### Backend - folder that contains the back-end python codes.
-* ### Frontend - folder that contains the front-end react js codes
+* ### Backend 
+- folder that contains the back-end Python codes.
+* ### Frontend 
+- folder that contains the front-end Reactjs codes
 
