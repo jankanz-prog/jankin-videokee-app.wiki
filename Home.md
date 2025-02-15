@@ -1,5 +1,11 @@
 ### Welcome to the jankin-videokee-app wiki!
 
+## System Requirements:
+This application uses the following technologies:
+* React/Vite
+* Python
+* Sql Server
+
 # Task execution:
 
 When working on a task, create a branch from Dev, and name it similar to your task id. example "Task-001"
